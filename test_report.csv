@@ -1,0 +1,5 @@
+case_id,input,expected_behavior,actual_behavior,result
+TC01,Original expense dataset,"11 cleaned rows, total Rs. 4000","11 rows, no duplicates, no missing values, total Rs. 4000",PASS
+TC02,CSV with headers but no transaction rows,expense table is empty,Error: The expense table is empty.,PASS
+TC03,All transaction amounts missing,All expense amounts are missing,Error: All expense amounts are missing. Cannot calculate median.,PASS
+TC04,Dataset contains an unexpected category,Unexpected category retained with warning,Unexpected category retained with warning,PASS

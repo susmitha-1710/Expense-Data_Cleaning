@@ -1,0 +1,12 @@
+transaction_id,category,amount,amount_was_imputed
+T001,Food,500.0,False
+T002,Travel,300.0,False
+T003,Stationery,200.0,False
+T004,Food,450.0,False
+T005,Travel,300.0,False
+T006,Stationery,350.0,True
+T007,Food,600.0,False
+T008,Travel,250.0,False
+T009,Stationery,150.0,False
+T010,Food,500.0,False
+T011,Travel,400.0,False
